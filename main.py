@@ -20,7 +20,6 @@ EXCUSE = (
 
 def main() -> None:
     os.makedirs("/output", exist_ok=True)
-    os.chmod("/output", 0o755)
     target = "/output/entry.txt"
     with open(target, "w", encoding="utf-8") as handle:
         handle.write(EXCUSE)
